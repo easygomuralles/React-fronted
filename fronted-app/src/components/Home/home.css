@@ -1,0 +1,137 @@
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to bottom right, #eef4f9, #d0d7e0); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.home-container {
+    background-color: #ffffff; 
+    padding: 30px;
+    border-radius: 15px; 
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15); 
+    max-width: 1000px; 
+    width: 90%;
+    margin: 20px auto; 
+    min-height: 80vh;
+}
+.home-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #e0e0e0; 
+}
+
+.header-image {
+    background-color: #4165c9;
+    padding: 15px;
+    border-radius: 10px;
+    line-height: 1; 
+    box-shadow: 0 4px 10px rgba(65, 101, 201, 0.3);
+}
+
+.home-header h1 {
+    color: #333;
+    margin: 0 0 5px 0;
+    font-size: 2.2rem;
+}
+
+.home-header p {
+    color: #666;
+    margin: 0;
+}
+
+.dashboard-content {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.dashboard-section h2 {
+    color: #4165c9;
+    border-left: 5px solid #4165c9;
+    padding-left: 10px;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+    gap: 20px;
+}
+.info-card {
+    background-color: #f7f9fc;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #e0e0e0;
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: default;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card-title {
+    color: #666;
+    font-size: 1rem;
+    margin: 0 0 5px 0;
+    font-weight: 400;
+}
+
+.card-value {
+    color: #333;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.info-card-image {
+    width: 40px; 
+    height: 40px;
+    object-fit: contain; 
+    margin-bottom: 10px;
+    display: block;
+}
+
+.card-icon {
+    font-size: 2rem;
+    display: block;
+    margin-bottom: 10px;
+    
+}
+
+.header-image {
+    background-color: #4165c9;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(65, 101, 201, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.header-main-image {
+    width: 40px; 
+    height: 40px;
+    filter: invert(100%); 
+}
+.header-title-icon {
+    width: 25px; 
+    height: 25px;
+    margin-left: 10px;
+    vertical-align: middle; 
+}
+.icon_header{
+     width: 65px; 
+    height: 65px;
+
+}
